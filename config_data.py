@@ -10,9 +10,9 @@ Tugas            : Menyiapkan data 15 titik lokasi paket, posisi kantor pusat,
 
 import numpy as np
 
-# =============================================================================
+
 # PARAMETER OPERASIONAL (Mengacu pada Tabel 3 Jurnal Asli)
-# =============================================================================
+
 N_WORKERS = 3
 DEPOT = np.array([1000.0, 1000.0])  # Kantor pusat (Delivery Center) dalam meter
 
@@ -21,9 +21,9 @@ T_EXT_PER_PKG = 132.76           # Waktu serah terima eksternal per paket (detik
 WORKER_SPEED = 5000.0 / 3600.0   # Kecepatan jalan kurir: 5 km/jam (~1.3889 m/detik)
 RANDOM_STATE = 42
 
-# =============================================================================
+
 # DATASET MINI: 15 TITIK PENGANTARAN PADA AREA 2000 m x 2000 m
-# =============================================================================
+
 # Sebaran dirancang timpang agar perbedaan k-Means murni vs RA-IE terlihat jelas:
 # - P1..P9   : Zona padat dekat kantor pusat (sisi utara-timur laut)
 # - P10..P12 : Zona sedang (sisi barat daya)
