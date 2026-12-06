@@ -1,10 +1,11 @@
 """
 Modul 2 — Perhitungan Jarak, Rute TSP (Nearest Neighbor + 2-opt), & Beban Kerja
-Penanggung Jawab : [ISI NAMA ANGGOTA 3] ([ISI NPM 3])
-Tugas            : Menghitung jarak Euclidean, menyusun rute pengantaran TSP
-                   dengan heuristik Nearest Neighbor + perbaikan 2-opt Local Search,
-                   serta menghitung 5 komponen waktu kerja kurir (t_Int, t_OW,
-                   t_Tra, t_Ext, t_Ret).
+Penanggung Jawab : Muhammad Abel Cakrawangsa (G1A024077)
+Peran            : Penghitung Jarak & Rute Kurir, Menyusun Laporan
+Tugas            : Membuat fungsi penghitung jarak antar titik, mencari urutan
+                   rute pengantaran terpendek untuk tiap kurir (Nearest Neighbor
+                   + perbaikan 2-opt Local Search), dan menghitung total 5
+                   komponen waktu kerja kurir (t_Int, t_OW, t_Tra, t_Ext, t_Ret).
 """
 
 import numpy as np

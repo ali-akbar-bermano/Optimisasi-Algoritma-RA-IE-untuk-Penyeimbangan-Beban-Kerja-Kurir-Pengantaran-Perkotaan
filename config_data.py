@@ -1,9 +1,11 @@
 """
 Modul 1 — Dataset & Parameter Simulasi
-Penanggung Jawab : [ISI NAMA ANGGOTA 2] ([ISI NPM 2])
-Tugas            : Menyiapkan konstanta parameter operasional (mengacu pada
-                   Tabel 3 jurnal Moreno-Saavedra dkk., 2024) dan koordinat
-                   15 titik pengantaran studi kasus mini.
+Penanggung Jawab : Muhammad Fikran Al Fariz (G1A024025)
+Peran            : Penyiap Data & Parameter, Menyusun Laporan
+Tugas            : Menyiapkan data 15 titik lokasi paket, posisi kantor pusat,
+                   jumlah kurir, kecepatan jalan, serta waktu persiapan dan
+                   serah terima paket (mengacu pada Tabel 3 jurnal
+                   Moreno-Saavedra dkk., 2024).
 """
 
 import numpy as np

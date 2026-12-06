@@ -1,10 +1,11 @@
 """
 Program Utama (Entry Point & Integrasi Seluruh Modul)
-Penanggung Jawab : [ISI NAMA ANDA / ANGGOTA 1] ([ISI NPM 1]) — Lead Developer
-Tugas            : Mengorkestrasi alur simulasi dari seluruh modul tim
-                   (config_data, workload_tsp, ra_ie_algorithm, reporting_viz),
-                   menjalankan eksperimen perbandingan k-Means Murni vs RA-IE,
-                   menampilkan hasil evaluasi, serta mengekspor grafik 300 DPI.
+Penanggung Jawab : Ali Akbar Bermano (G1A024041)
+Peran            : Membuat Algoritma Utama, Menyusun Laporan
+Tugas            : Menggabungkan seluruh file anggota (config_data,
+                   workload_tsp, ra_ie_algorithm, reporting_viz), menghitung
+                   selisih beban kerja dan persentase penurunannya, serta
+                   menjalankan program utama dan mengekspor grafik 300 DPI.
 """
 
 import os

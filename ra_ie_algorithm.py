@@ -1,13 +1,12 @@
 """
 Modul 3 (INTI) — Algoritma k-Means Baseline, RA-IE, & Evaluasi Fungsi Objektif
-Penanggung Jawab : [ISI NAMA ANDA / ANGGOTA 1] ([ISI NPM 1]) — Lead Developer
-Tugas            : Mengimplementasikan logika inti penelitian, yaitu:
-                   1. Inisialisasi centroid & baseline k-Means murni.
-                   2. Algoritma RA-IE (Recursive Algorithm with k-Means
-                      Initialization and Integer Encoding) beserta mekanisme
-                      exclusion strategy dan pencatatan trace log tiap putaran.
-                   3. Evaluasi vektor Integer Encoding x dan fungsi objektif g(x).
-                   4. Perhitungan persentase penurunan selisih beban kerja.
+Penanggung Jawab : Ali Akbar Bermano (G1A024041)
+Peran            : Membuat Algoritma Utama, Menyusun Laporan
+Tugas            : Membuat inti algoritma RA-IE (pembagian paket per putaran,
+                   aturan melewati kurir yang bebannya sudah tinggi / exclusion
+                   strategy, dan pencatatan langkah kerja), metode k-Means
+                   pembanding, evaluasi fungsi objektif g(x), serta perhitungan
+                   persentase penurunan selisih beban kerja.
 """
 
 import numpy as np

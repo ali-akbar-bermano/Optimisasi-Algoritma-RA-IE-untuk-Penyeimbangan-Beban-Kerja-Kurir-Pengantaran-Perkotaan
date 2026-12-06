@@ -1,10 +1,10 @@
 """
 Modul 4 — Output Tabel Terminal & Visualisasi Grafik (300 DPI)
-Penanggung Jawab : [ISI NAMA ANGGOTA 4] ([ISI NPM 4])
-Tugas            : Mencetak Trace Table, mencetak tabel perbandingan k-Means
-                   Murni vs RA-IE ke terminal, serta membuat dan menyimpan
-                   2 grafik hasil eksperimen (fig1_clusters.png dan
-                   fig2_workload_bar.png).
+Penanggung Jawab : Afifah Chairunnisya (G1A024082)
+Peran            : Pembuat Tabel & Grafik, Menyusun Laporan
+Tugas            : Membuat tampilan tabel langkah kerja (trace table) dan tabel
+                   perbandingan hasil di terminal, serta membuat 2 grafik gambar
+                   beresolusi 300 DPI (fig1_clusters.png dan fig2_workload_bar.png).
 """
 
 import numpy as np
