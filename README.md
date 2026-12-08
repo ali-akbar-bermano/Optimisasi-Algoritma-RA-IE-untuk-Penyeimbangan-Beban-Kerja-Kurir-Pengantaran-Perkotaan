@@ -20,7 +20,7 @@ Proyek ini mengadaptasi dan menyimulasikan algoritma **RA-IE** (*Recursive Algor
 3. **Membandingkan *k-Means* Murni vs RA-IE** menggunakan fungsi objektif selisih beban kerja:
    $$g(x) = \max_{1 \le k \le N_W}(t_W^k) - \min_{1 \le j \le N_W}(t_W^j)$$
 4. **Mencetak hasil lengkap & menghasilkan grafik 300 DPI:**
-   - *Trace table* langkah demi langkah pembagian paket RA-IE (termasuk mekanisme *exclusion strategy*).
+   - *Trace table* langkah demi langkah untuk pembagian paket RA-IE (termasuk mekanisme *exclusion strategy*).
    - Tabel perbandingan 5 komponen waktu kerja antara *k-Means* Murni dan RA-IE.
    - Grafik `fig1_clusters.png` (peta klaster & rute kurir) dan `fig2_workload_bar.png` (*stacked bar chart* 5 komponen waktu).
 
