@@ -1,6 +1,6 @@
 # Pembagian Tugas Kelompok (4 Orang)
 
-Berikut pembagian pengerjaan kode simulasi algoritma RA-IE di folder `ra_ie_project`:
+Berikut pembagian pengerjaan kode simulasi algoritma RA-IE pada repositori ini:
 
 | Nama | NPM | Peran | Rincian |
 | :--- | :---: | :--- | :--- |

@@ -1,0 +1,4 @@
+# .mailmap — menyeragamkan nama penulis commit di riwayat Git/GitHub.
+# Format: Nama Kanonik <email> <email-lama>
+Muhammad Abel Cakrawangsa <abelcakrawangsa@gmail.com>
+Ali Akbar Bermano <aliakbarbermano2006@gmail.com>

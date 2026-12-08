@@ -51,10 +51,12 @@ Proyek ini mengadaptasi dan menyimulasikan algoritma **RA-IE** (*Recursive Algor
 ├── config_data.py         # Parameter Tabel 3 & dataset mini 15 titik paket (Muhammad Fikran Al Fariz)
 ├── workload_tsp.py        # Jarak Euclidean, rute TSP NN + 2-opt & 5 komponen waktu (Muhammad Abel Cakrawangsa)
 ├── reporting_viz.py       # Pencetakan Trace Table, tabel perbandingan & grafik 300 DPI (Afifah Chairunnisya)
+├── test_workload_tsp.py   # Pengujian unit modul jarak, rute TSP & beban kerja (Muhammad Abel Cakrawangsa)
+├── requirements.txt       # Daftar dependensi Python (numpy, scikit-learn, matplotlib)
+├── .mailmap               # Penyeragaman nama penulis commit di riwayat Git
 ├── fig1_clusters.png      # Output Grafik 1: Peta klaster & rute k-Means Murni vs RA-IE
 ├── fig2_workload_bar.png  # Output Grafik 2: Stacked bar chart 5 komponen waktu kerja
 ├── pembagian_tugas.md     # Rincian pembagian tugas (Markdown)
-├── pembagian_tugas.docx   # Rincian pembagian tugas (Word)
 └── README.md              # Dokumentasi proyek
 ```
 
@@ -64,8 +66,9 @@ Proyek ini mengadaptasi dan menyimulasikan algoritma **RA-IE** (*Recursive Algor
 
 ### Prasyarat Library Python 3
 ```bash
-pip install numpy scikit-learn matplotlib
+pip install -r requirements.txt
 ```
+> Alternatif tanpa file `requirements.txt`: `pip install numpy scikit-learn matplotlib`
 
 ### Menjalankan Simulasi Lengkap
 **Di Git Bash / Linux / macOS:**
@@ -81,4 +84,10 @@ python main.py
 ### Menampilkan *Trace Table*-nya Saja di Terminal
 ```bash
 python -c "import config_data as c, ra_ie_algorithm as a, reporting_viz as r; _, _, tr = a.ra_ie(c.POINTS, c.DEPOT, c.N_WORKERS); r.print_trace_table(tr)"
+```
+
+### Menjalankan Pengujian Unit
+Pengujian ini memverifikasi fungsi jarak Euclidean, total jarak rute, heuristik TSP *Nearest Neighbor* + *2-opt*, serta perhitungan 5 komponen waktu kerja kurir pada `workload_tsp.py`.
+```bash
+python -m unittest -v test_workload_tsp
 ```
